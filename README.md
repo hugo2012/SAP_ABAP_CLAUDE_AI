@@ -19,3 +19,5 @@ https://github.com/YahorNovik/sap-adt-mcp-server
 https://community.sap.com/t5/technology-blog-posts-by-members/generative-ai-use-cases-for-sap-abap/ba-p/13885926
 
 
+https://github.com/babamba2/superclaude-for-sap
+
